@@ -1,0 +1,676 @@
+{
+  "summary": {
+    "total_events": 1160,
+    "unique_channels": 95,
+    "unique_currencies": 221,
+    "unique_exchanges": 1,
+    "overall_success_rate": 0.2776,
+    "date_range_start": "2019-01-02 15:44:53",
+    "date_range_end": "2022-02-02 18:04:34",
+    "top_channels": {
+      "Binance Moon Pump\u2122": 290,
+      "Binance Pump Tracker\u2122": 122,
+      "Whales Crypto Guide": 72,
+      "Crypto Pump Island": 66,
+      "Crypto Tree \ud83c\udf84": 50,
+      "Binance Royal Pump": 44,
+      "Bitcoin Pump Group": 33,
+      "Crypto Profit Coach\u2122": 25,
+      "APE crypto": 23,
+      "Crypto Advisor": 20
+    },
+    "top_currencies": {
+      "NXS": 31,
+      "BRD": 28,
+      "VIB": 25,
+      "NEBL": 25,
+      "APPC": 23,
+      "NAV": 23,
+      "VIA": 22,
+      "OAX": 21,
+      "CTXC": 20,
+      "RDN": 19
+    }
+  },
+  "temporal": {
+    "monthly_counts": {
+      "2019-01": 8,
+      "2019-02": 15,
+      "2019-03": 51,
+      "2019-04": 16,
+      "2019-05": 33,
+      "2019-06": 35,
+      "2019-07": 29,
+      "2019-08": 28,
+      "2019-09": 25,
+      "2019-10": 21,
+      "2019-11": 6,
+      "2019-12": 8,
+      "2020-01": 11,
+      "2020-02": 8,
+      "2020-03": 19,
+      "2020-04": 14,
+      "2020-05": 14,
+      "2020-06": 44,
+      "2020-07": 82,
+      "2020-08": 54,
+      "2020-09": 7,
+      "2020-10": 6,
+      "2020-11": 16,
+      "2020-12": 11,
+      "2021-01": 16,
+      "2021-02": 76,
+      "2021-03": 78,
+      "2021-04": 85,
+      "2021-05": 62,
+      "2021-06": 38,
+      "2021-07": 28,
+      "2021-08": 36,
+      "2021-09": 36,
+      "2021-10": 60,
+      "2021-11": 45,
+      "2021-12": 24,
+      "2022-01": 14,
+      "2022-02": 1
+    },
+    "weekday_dist": {
+      "Sunday": 203,
+      "Tuesday": 177,
+      "Saturday": 174,
+      "Friday": 158,
+      "Wednesday": 153,
+      "Monday": 150,
+      "Thursday": 145
+    },
+    "hourly_dist": {
+      "0": 3,
+      "1": 8,
+      "2": 9,
+      "3": 17,
+      "4": 17,
+      "5": 16,
+      "6": 18,
+      "7": 27,
+      "8": 39,
+      "9": 33,
+      "10": 34,
+      "11": 47,
+      "12": 55,
+      "13": 71,
+      "14": 85,
+      "15": 139,
+      "16": 181,
+      "17": 159,
+      "18": 93,
+      "19": 53,
+      "20": 23,
+      "21": 19,
+      "22": 3,
+      "23": 11
+    },
+    "trend_slope": 0.5296,
+    "trend_direction": "increasing"
+  },
+  "pdi_stats": {
+    "count": 71772.0,
+    "mean": 0.4844,
+    "std": 0.0692,
+    "min": 0.2163,
+    "25%": 0.4296,
+    "50%": 0.4839,
+    "75%": 0.5323,
+    "max": 0.9302
+  },
+  "risk_distribution": {
+    "Low": 41674,
+    "Moderate": 29740,
+    "High": 321,
+    "Critical": 36,
+    "Very Low": 1
+  },
+  "classification_rf": {
+    "accuracy": 0.4789,
+    "precision": 0.7133,
+    "recall": 0.3636,
+    "f1_score": 0.4817,
+    "roc_auc": 0.5282
+  },
+  "classification_gb": {
+    "accuracy": 0.5563,
+    "precision": 0.6694,
+    "recall": 0.6594,
+    "f1_score": 0.6643,
+    "roc_auc": 0.5203
+  },
+  "top_channels": [
+    {
+      "channel": "Binance Moon Pump\u2122",
+      "frequency_raw": 290,
+      "success_rate": 0.017241379310344827,
+      "frequency_norm": 1.0,
+      "recency_score": 0.12499567791407237,
+      "target_diversity": 0.5294117647058824,
+      "risk_score": 0.4831127258465062,
+      "risk_tier": "Medium",
+      "confidence": 1.0
+    },
+    {
+      "channel": "Whales Crypto Expert\u2122",
+      "frequency_raw": 6,
+      "success_rate": 1.0,
+      "frequency_norm": 0.020689655172413793,
+      "recency_score": 0.5697934004303397,
+      "target_diversity": 0.02262443438914027,
+      "risk_score": 0.42449698559394744,
+      "risk_tier": "Medium",
+      "confidence": 0.451
+    },
+    {
+      "channel": "Pumps Leaks",
+      "frequency_raw": 2,
+      "success_rate": 1.0,
+      "frequency_norm": 0.006896551724137931,
+      "recency_score": 0.5594097762477395,
+      "target_diversity": 0.00904977375565611,
+      "risk_score": 0.41554555331476867,
+      "risk_tier": "Medium",
+      "confidence": 0.181
+    },
+    {
+      "channel": "Crypto Coin Pump Signals",
+      "frequency_raw": 2,
+      "success_rate": 1.0,
+      "frequency_norm": 0.006896551724137931,
+      "recency_score": 0.5565997320197229,
+      "target_diversity": 0.00904977375565611,
+      "risk_score": 0.41498354446916536,
+      "risk_tier": "Medium",
+      "confidence": 0.181
+    },
+    {
+      "channel": "Big Pumps Binance\u2122",
+      "frequency_raw": 3,
+      "success_rate": 1.0,
+      "frequency_norm": 0.010344827586206896,
+      "recency_score": 0.4356718052636122,
+      "target_diversity": 0.013574660633484163,
+      "risk_score": 0.39262975815055356,
+      "risk_tier": "Medium",
+      "confidence": 0.259
+    },
+    {
+      "channel": "Kucoin Pump Signals | Crypto Trading",
+      "frequency_raw": 4,
+      "success_rate": 1.0,
+      "frequency_norm": 0.013793103448275862,
+      "recency_score": 0.41877945130367134,
+      "target_diversity": 0.01809954751131222,
+      "risk_score": 0.39108308639117584,
+      "risk_tier": "Medium",
+      "confidence": 0.33
+    },
+    {
+      "channel": "Crypto Pump Island",
+      "frequency_raw": 66,
+      "success_rate": 0.9242424242424242,
+      "frequency_norm": 0.22758620689655173,
+      "recency_score": 0.006386742846527361,
+      "target_diversity": 0.18552036199095023,
+      "risk_score": 0.3881365947997484,
+      "risk_tier": "Medium",
+      "confidence": 0.999
+    },
+    {
+      "channel": "Binance Trading Signals",
+      "frequency_raw": 2,
+      "success_rate": 1.0,
+      "frequency_norm": 0.006896551724137931,
+      "recency_score": 0.31704223830724826,
+      "target_diversity": 0.00904977375565611,
+      "risk_score": 0.3670720457266704,
+      "risk_tier": "Medium",
+      "confidence": 0.181
+    },
+    {
+      "channel": "Crypto Binance Trading | Signals & Pumps",
+      "frequency_raw": 9,
+      "success_rate": 1.0,
+      "frequency_norm": 0.03103448275862069,
+      "recency_score": 0.24717305436516288,
+      "target_diversity": 0.04072398190045249,
+      "risk_score": 0.36592080216652606,
+      "risk_tier": "Medium",
+      "confidence": 0.593
+    },
+    {
+      "channel": "Crypto Signal",
+      "frequency_raw": 2,
+      "success_rate": 1.0,
+      "frequency_norm": 0.006896551724137931,
+      "recency_score": 0.22736534966326077,
+      "target_diversity": 0.00904977375565611,
+      "risk_score": 0.3491366679978729,
+      "risk_tier": "Medium",
+      "confidence": 0.181
+    },
+    {
+      "channel": "WallStreetBets Events \ud83d\udef8",
+      "frequency_raw": 2,
+      "success_rate": 1.0,
+      "frequency_norm": 0.006896551724137931,
+      "recency_score": 0.22616449036629122,
+      "target_diversity": 0.00904977375565611,
+      "risk_score": 0.348896496138479,
+      "risk_tier": "Medium",
+      "confidence": 0.181
+    },
+    {
+      "channel": "Binance Signal VIP",
+      "frequency_raw": 4,
+      "success_rate": 1.0,
+      "frequency_norm": 0.013793103448275862,
+      "recency_score": 0.09043644460173758,
+      "target_diversity": 0.01809954751131222,
+      "risk_score": 0.32541448505078907,
+      "risk_tier": "Medium",
+      "confidence": 0.33
+    },
+    {
+      "channel": "\ud83d\udc33WHALE BINANCE GROUP PUMP \ud83d\udc33",
+      "frequency_raw": 3,
+      "success_rate": 0.6666666666666666,
+      "frequency_norm": 0.010344827586206896,
+      "recency_score": 0.5796339374827485,
+      "target_diversity": 0.013574660633484163,
+      "risk_score": 0.3214221845943809,
+      "risk_tier": "Medium",
+      "confidence": 0.259
+    },
+    {
+      "channel": "Crypto News",
+      "frequency_raw": 3,
+      "success_rate": 1.0,
+      "frequency_norm": 0.010344827586206896,
+      "recency_score": 0.07899461063056089,
+      "target_diversity": 0.013574660633484163,
+      "risk_score": 0.3212943192239433,
+      "risk_tier": "Medium",
+      "confidence": 0.259
+    },
+    {
+      "channel": "Binance Royal Pump",
+      "frequency_raw": 44,
+      "success_rate": 0.75,
+      "frequency_norm": 0.15172413793103448,
+      "recency_score": 0.11203229300438809,
+      "target_diversity": 0.13122171945701358,
+      "risk_score": 0.3212182857189928,
+      "risk_tier": "Medium",
+      "confidence": 0.988
+    }
+  ],
+  "top_currencies": [
+    {
+      "currency": "NXS",
+      "times_pumped": 31,
+      "channels_targeting": 14,
+      "success_rate": 0.3548387096774194,
+      "pump_freq_norm": 1.0,
+      "multi_channel_score": 0.14736842105263157,
+      "recency_score": 0.21546987831593117,
+      "vulnerability_score": 0.5078722644299024,
+      "risk_tier": "High"
+    },
+    {
+      "currency": "BRD",
+      "times_pumped": 28,
+      "channels_targeting": 20,
+      "success_rate": 0.4642857142857143,
+      "pump_freq_norm": 0.9032258064516129,
+      "multi_channel_score": 0.21052631578947367,
+      "recency_score": 0.12244299470464272,
+      "vulnerability_score": 0.5031984889825579,
+      "risk_tier": "High"
+    },
+    {
+      "currency": "NEBL",
+      "times_pumped": 25,
+      "channels_targeting": 15,
+      "success_rate": 0.44,
+      "pump_freq_norm": 0.8064516129032258,
+      "multi_channel_score": 0.15789473684210525,
+      "recency_score": 0.1651044710146042,
+      "vulnerability_score": 0.45649741937884597,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "VIB",
+      "times_pumped": 25,
+      "channels_targeting": 9,
+      "success_rate": 0.32,
+      "pump_freq_norm": 0.8064516129032258,
+      "multi_channel_score": 0.09473684210526316,
+      "recency_score": 0.3310942298668257,
+      "vulnerability_score": 0.43560640952246865,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "OAX",
+      "times_pumped": 21,
+      "channels_targeting": 11,
+      "success_rate": 0.47619047619047616,
+      "pump_freq_norm": 0.6774193548387096,
+      "multi_channel_score": 0.11578947368421053,
+      "recency_score": 0.12789787918818668,
+      "vulnerability_score": 0.40427644354044806,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "NAV",
+      "times_pumped": 23,
+      "channels_targeting": 14,
+      "success_rate": 0.34782608695652173,
+      "pump_freq_norm": 0.7419354838709677,
+      "multi_channel_score": 0.14736842105263157,
+      "recency_score": 0.09866336392920616,
+      "vulnerability_score": 0.3982755509465079,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "VIA",
+      "times_pumped": 22,
+      "channels_targeting": 16,
+      "success_rate": 0.36363636363636365,
+      "pump_freq_norm": 0.7096774193548387,
+      "multi_channel_score": 0.16842105263157894,
+      "recency_score": 0.05641004957318532,
+      "vulnerability_score": 0.38986295827715695,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "RDN",
+      "times_pumped": 19,
+      "channels_targeting": 13,
+      "success_rate": 0.47368421052631576,
+      "pump_freq_norm": 0.6129032258064516,
+      "multi_channel_score": 0.1368421052631579,
+      "recency_score": 0.1429427599217516,
+      "vulnerability_score": 0.3885891219678892,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "APPC",
+      "times_pumped": 23,
+      "channels_targeting": 10,
+      "success_rate": 0.30434782608695654,
+      "pump_freq_norm": 0.7419354838709677,
+      "multi_channel_score": 0.10526315789473684,
+      "recency_score": 0.09976831050737597,
+      "vulnerability_score": 0.37704541192636837,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "CTXC",
+      "times_pumped": 20,
+      "channels_targeting": 10,
+      "success_rate": 0.3,
+      "pump_freq_norm": 0.6451612903225806,
+      "multi_channel_score": 0.10526315789473684,
+      "recency_score": 0.12562772236453665,
+      "vulnerability_score": 0.34596639944126795,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "QSP",
+      "times_pumped": 16,
+      "channels_targeting": 10,
+      "success_rate": 0.4375,
+      "pump_freq_norm": 0.5161290322580645,
+      "multi_channel_score": 0.10526315789473684,
+      "recency_score": 0.140111799374321,
+      "vulnerability_score": 0.3373527206701549,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "GVT",
+      "times_pumped": 12,
+      "channels_targeting": 8,
+      "success_rate": 0.6666666666666666,
+      "pump_freq_norm": 0.3870967741935484,
+      "multi_channel_score": 0.08421052631578947,
+      "recency_score": 0.08090343658767261,
+      "vulnerability_score": 0.33533868470150685,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "EVX",
+      "times_pumped": 18,
+      "channels_targeting": 12,
+      "success_rate": 0.2777777777777778,
+      "pump_freq_norm": 0.5806451612903226,
+      "multi_channel_score": 0.12631578947368421,
+      "recency_score": 0.1973301781106066,
+      "vulnerability_score": 0.3338487249810694,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "SNM",
+      "times_pumped": 10,
+      "channels_targeting": 7,
+      "success_rate": 0.7,
+      "pump_freq_norm": 0.3225806451612903,
+      "multi_channel_score": 0.07368421052631578,
+      "recency_score": 0.16242595502059776,
+      "vulnerability_score": 0.33068817169112025,
+      "risk_tier": "Medium"
+    },
+    {
+      "currency": "DLT",
+      "times_pumped": 15,
+      "channels_targeting": 12,
+      "success_rate": 0.4,
+      "pump_freq_norm": 0.4838709677419355,
+      "multi_channel_score": 0.12631578947368421,
+      "recency_score": 0.11329037247047119,
+      "vulnerability_score": 0.3179273419486692,
+      "risk_tier": "Medium"
+    }
+  ],
+  "early_warning": {
+    "threshold": 0.75,
+    "total_pumps": 94,
+    "detected": 19,
+    "lead_times": [
+      24.0,
+      18.98,
+      22.07,
+      23.85,
+      13.5,
+      24.0,
+      12.02,
+      24.0,
+      24.0,
+      12.0,
+      12.0,
+      23.97,
+      23.98,
+      12.0,
+      24.0,
+      20.95,
+      24.0,
+      2.98,
+      12.0
+    ],
+    "missed": [
+      "2019-03-17 19:00:00",
+      "2019-08-01 20:00:00",
+      "2019-09-15 19:00:00",
+      "2019-10-02 18:00:00",
+      "2019-10-03 14:00:00",
+      "2019-10-27 15:55:00",
+      "2019-11-05 16:00:00",
+      "2019-12-19 17:00:00",
+      "2019-12-23 15:30:00",
+      "2020-01-12 20:00:00",
+      "2020-01-16 19:00:00",
+      "2020-01-20 16:00:00",
+      "2020-01-30 16:30:00",
+      "2020-03-24 15:58:00",
+      "2020-03-25 15:56:00",
+      "2020-03-31 12:58:00",
+      "2020-04-10 15:58:00",
+      "2020-05-29 15:59:00",
+      "2020-06-03 16:00:00",
+      "2020-06-04 14:59:00",
+      "2020-06-10 15:58:00",
+      "2020-06-14 16:00:00",
+      "2020-06-24 16:00:00",
+      "2020-06-28 16:00:00",
+      "2020-07-21 16:00:00",
+      "2020-07-24 17:00:00",
+      "2020-07-30 18:00:00",
+      "2020-08-02 16:00:00",
+      "2020-08-05 12:49:00",
+      "2020-08-25 18:00:00",
+      "2020-10-17 16:00:00",
+      "2020-10-18 18:00:00",
+      "2020-11-04 17:00:00",
+      "2020-11-05 15:01:00",
+      "2020-11-06 20:00:00",
+      "2020-11-09 16:00:00",
+      "2020-11-18 18:00:00",
+      "2020-12-20 19:00:00",
+      "2021-02-05 17:00:00",
+      "2021-02-05 21:00:00",
+      "2021-02-06 18:00:00",
+      "2021-02-13 21:01:00",
+      "2021-02-16 17:00:00",
+      "2021-02-21 17:00:00",
+      "2021-02-22 17:00:00",
+      "2021-02-24 17:00:00",
+      "2021-03-10 16:00:00",
+      "2021-03-14 17:00:00",
+      "2021-03-14 19:02:00",
+      "2021-03-17 17:01:00",
+      "2021-03-18 17:00:00",
+      "2021-03-23 16:01:00",
+      "2021-04-11 17:00:00",
+      "2021-04-21 20:59:00",
+      "2021-04-23 15:00:00",
+      "2021-04-24 21:00:00",
+      "2021-05-02 18:00:00",
+      "2021-05-14 10:55:00",
+      "2021-05-21 08:07:00",
+      "2021-05-21 16:00:00",
+      "2021-05-30 12:42:00",
+      "2021-05-30 17:00:00",
+      "2021-08-07 15:01:00",
+      "2021-08-29 17:00:00",
+      "2021-09-05 17:00:00",
+      "2021-09-15 17:01:00",
+      "2021-09-22 16:00:00",
+      "2021-10-03 15:52:00",
+      "2021-10-24 17:00:00",
+      "2021-10-30 17:31:00",
+      "2021-10-31 15:00:00",
+      "2021-11-12 16:00:00",
+      "2021-11-16 16:00:00",
+      "2021-12-05 15:00:00",
+      "2022-01-02 17:00:00"
+    ],
+    "false_alerts": 1564,
+    "fpr": 0.0252,
+    "detection_rate": 0.2021,
+    "mean_lead_time_h": 18.65,
+    "median_lead_time_h": 22.07
+  },
+  "alert_levels": {
+    "LOW": 55948,
+    "MEDIUM": 13805,
+    "HIGH": 1931,
+    "CRITICAL": 316
+  },
+  "coordination_events": 25,
+  "ablation": [
+    {
+      "group": "baseline_only",
+      "f1": 0.574,
+      "n_features": 3,
+      "improvement": 0.0
+    },
+    {
+      "group": "liquidity_features",
+      "f1": 0.5844,
+      "n_features": 4,
+      "improvement": 1.81
+    },
+    {
+      "group": "microstructure_features",
+      "f1": 0.6376,
+      "n_features": 3,
+      "improvement": 11.08
+    },
+    {
+      "group": "pdi_enhanced",
+      "f1": 0.5094,
+      "n_features": 1,
+      "improvement": -11.25
+    },
+    {
+      "group": "all_structural",
+      "f1": 0.7633,
+      "n_features": 46,
+      "improvement": 32.98
+    }
+  ],
+  "feature_importance": [
+    {
+      "name": "vpin_proxy",
+      "importance": 0.066
+    },
+    {
+      "name": "volume_std_50",
+      "importance": 0.0643
+    },
+    {
+      "name": "price_range_50",
+      "importance": 0.0618
+    },
+    {
+      "name": "price_range_20",
+      "importance": 0.0502
+    },
+    {
+      "name": "kyle_lambda_proxy_20",
+      "importance": 0.0474
+    },
+    {
+      "name": "return_volatility_50",
+      "importance": 0.0425
+    },
+    {
+      "name": "garman_klass_volatility_20",
+      "importance": 0.0383
+    },
+    {
+      "name": "volume_std_20",
+      "importance": 0.0367
+    },
+    {
+      "name": "return_volatility_20",
+      "importance": 0.0361
+    },
+    {
+      "name": "volume_mean_50",
+      "importance": 0.0339
+    },
+    {
+      "name": "parkinson_volatility_20",
+      "importance": 0.0322
+    },
+    {
+      "name": "returns_mean_50",
+      "importance": 0.032
+    }
+  ]
+}
